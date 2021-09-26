@@ -12,7 +12,7 @@ In this tutorial, we'll learn a brief about the following concepts:
 # 1. Application Programming Interface
 An API (Application Programming Interface) is a software-to-software interface that enables two applications to exchange data among each other. 
 
-### a. API verbs
+### A. API verbs
 **GET**: Request to retrieve resource representation/information. As GET requests do not change the state of the resource, these are said to be safe methods. 
 <br>
 Standard response code: 200 (OK)
@@ -38,6 +38,14 @@ Standard response code: 200 (OK) or 201 (Created)
 <br>
 <br>
 Sample url: https://api.github.com/users/octocat 
+<br>
+<br>
+### A. API verbs
+**REST**: (Representation State transfer) 
+**SOAP**: (Simple Object Access Protocol)- Need to follow WSDL 
+**GraphQL**:
+**Hypermedia**:A way of using REST API)
+
 
 # 2. Postman
 # 3. Demo: Postman
