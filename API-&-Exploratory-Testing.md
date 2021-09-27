@@ -75,7 +75,8 @@ _Step 3_: Follow on-screen instructions and install it.
 Let’s take a break now and do a bit of exercise on our own.
 <br>
 **Challenge**
-_For this challenge, I want you to go through this API_ dog.ceo/dog-api _and figure out what you think is interesting or important in this API. So the idea of this challenge is to try and map out all the different paths that you might want to test in this API. You can write them down in any way you want, maybe in a mind map or just a list, but try to create a fairly comprehensive summary of the API paths and commands that should be tested. As I mentioned, there are a few different sources of information that can help you with this. You can look at the documentation that is provided on this site, as well as some of the values returned by various calls that you use_.
+<br>
+_I want you to go through this API_ [https://dog.ceo/dog-api/](https://dog.ceo/dog-api/) _and figure out what you think is interesting or important in this API. So the idea of this challenge is to try and map out all the different paths that you might want to test in this API. You can write them down in any way you want, maybe in a mind map or just a list, but try to create a fairly comprehensive summary of the API paths and commands that should be tested. As I mentioned, there are a few different sources of information that can help you with this. You can look at the documentation that is provided on this site, as well as some of the values returned by various calls that you use_.
 # 5. Exploratory Testing: Introduction & Terminologies
 # 6. Demo: Exploratory Testing
 # 7. Questions?
