@@ -20,7 +20,7 @@ An API (Application Programming Interface) is a software-to-software interface t
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/API2.png" height="300">
 </kbd>
 <br>
-### A. API verbs
+### a. API verbs
 **GET**: Request to retrieve resource representation/information. As GET requests do not change the state of the resource, these are said to be safe methods. 
 <br>
 Standard response code: 200 (OK)
@@ -52,7 +52,7 @@ Standard response code: 200 (OK) or 201 (Created)
 Sample URL: https://api.github.com/users/octocat 
 <br>
 <br>
-### A. API verbs
+### b. API Types
 **REST**: (Representation State transfer) -  This is a very common way of creating APIs. When you make a REST API, you're following a set of standards laid out in the doctoral thesis of a guy named Roy Fielding. Probably most APIs created today are RESTful in nature, and if you aren't sure what kind of API you're working with, a good guess is that it's RESTful. In really simple terms, a RESTful API is one that consistently applies the actions that we talked about before, like GET, POST, PUT and DELETE, to resources, we could call these nouns, which are usually a URL that may have some parameters. We've got verbs, and nouns, working together in a RESTful API.
 <br>
 <br>
@@ -96,6 +96,9 @@ _Step 3_: Follow on-screen instructions and install it.
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Postman_home.png" height="400">
 </kbd>
 <br>
+Explore the various elements of the Postman.
+<br>
+
 # 3. Exploring an API
 
 _Step 1_: Go to the URL: [https://swapi.dev/](https://swapi.dev/).
@@ -113,5 +116,13 @@ Let’s take a break now and do a bit of exercise on our own.
 <br>
 _I want you to go through this API_ [https://dog.ceo/dog-api/](https://dog.ceo/dog-api/) _and figure out what you think is interesting or important in this API. So the idea of this challenge is to try and map out all the different paths that you might want to test in this API. You can write them down in any way you want, maybe in a mind map or just a list, but try to create a fairly comprehensive summary of the API paths and commands that should be tested. As I mentioned, there are a few different sources of information that can help you with this. You can look at the documentation that is provided on this site, as well as some of the values returned by various calls that you use_.
 # 5. Exploratory Testing: Introduction & Terminologies
+
+_"Exploratory software testing is a style of software testing that emphasizes the personal freedom and responsibility of the individual tester to continually optimize the value of her work by treating test-related learning, test design, test execution, and test result interpretation as mutually supportive activities that run in parallel throughout the project."  - Cem Karner_
+
+<br>
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Exploratory testing.png" height="400">
+</kbd>
+<br>
 # 6. Demo: Exploratory Testing
 # 7. Questions?
