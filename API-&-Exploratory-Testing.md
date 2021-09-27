@@ -71,7 +71,7 @@ _Step 2_: Download the file best suitable based on the configuration of your com
 _Step 3_: Follow on-screen instructions and install it.
 
 # 3. Demo: Postman
-# 4. Break
+# 4. Excercise: 10 mins
 Let’s take a break now and do a bit of exercise on our own.
 <br>
 **Challenge**
