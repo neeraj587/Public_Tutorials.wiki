@@ -10,7 +10,8 @@ In this tutorial, we'll learn a brief about the following concepts:
 7. Questions?
 
 # 1. Application Programming Interface
-An API (Application Programming Interface) is a software-to-software interface that enables two applications to exchange data among each other. 
+An API (Application Programming Interface) is a software-to-software interface that enables two applications to exchange data among each other.
+<br>
 <kbd>
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/API.png" height="205">
 </kbd>
