@@ -49,7 +49,7 @@ Standard response code: 200 (OK) or 201 (Created)
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/CRUD.png" height="300">
 </kbd>
 <br>
-Sample url: https://api.github.com/users/octocat 
+Sample URL: https://api.github.com/users/octocat 
 <br>
 <br>
 ### A. API verbs
@@ -89,9 +89,23 @@ _Step 1_: Go to [https://www.postman.com/downloads/](https://www.postman.com/dow
 </kbd>
 <br>
 _Step 2_: Download the file best suitable based on the configuration of your computer.
+<br>
 _Step 3_: Follow on-screen instructions and install it.
+<br>
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Postman_home.png" height="400">
+</kbd>
+<br>
+# 3. Exploring an API
 
-# 3. Demo: Postman
+_Step 1_: Go to the URL: [https://swapi.dev/](https://swapi.dev/).
+<br>
+_Step 2_: Follow the demo on screen. 
+<br>
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/ExploreAPI.png" height="400">
+</kbd>
+<br>
 # 4. Excercise: 10 mins
 Let’s take a break now and do a bit of exercise on our own.
 <br>
