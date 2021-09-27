@@ -151,4 +151,9 @@ _**Metrics**_: There are various forms of metrics that could be used to assess t
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/PairedTesting.png" height="400">
 </kbd>
 <br>
-# 7. Questions?
+# 8. Questions?
+<br>
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Thankyou.png" height="400">
+</kbd>
+<br>
