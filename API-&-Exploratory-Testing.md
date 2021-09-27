@@ -118,11 +118,37 @@ _I want you to go through this API_ [https://dog.ceo/dog-api/](https://dog.ceo/d
 # 5. Exploratory Testing: Introduction & Terminologies
 
 _"Exploratory software testing is a style of software testing that emphasizes the personal freedom and responsibility of the individual tester to continually optimize the value of her work by treating test-related learning, test design, test execution, and test result interpretation as mutually supportive activities that run in parallel throughout the project."  - Cem Karner_
+<br>
 
+_""Exploratory testing is simultaneously designing and executing tests to learn about the system, using your insights from the last experiment to inform the next." - Elizabeth Hendrickson_
 <br>
 <kbd>
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Exploratory testing.png" height="400">
 </kbd>
 <br>
+### Aspects of Exploratory testing:
+1. Learning 
+2. Experimentation 
+3. Freedom & Responsibility (for what to test & strategy)
+### Exploratory terminologies:
+#### _Session Based Test Management_
+_**Charters**_: It tells you what you are testing and why are you testing it. Test charters are usually quite broad, which doesn't tell you what tools or strategies to follow but at the same time, it provides you a structure and helps you to stay focused on what you are trying to do.
+<br>
+_**Time**_: Sessions are time-boxed. You are free to choose but the recommended setting is 45min-90mins.
+<br>
+**_Notes_**: This is a place where you recorded the observation or thoughts and to some extent what you did. These could be pretty sparse.
+<br>
+_**Metrics**_: There are various forms of metrics that could be used to assess the exploratory testing. Some of such metrics that we would use in our assignment are: 
+* Coverage: Area of the product you are working on and what type of testing you are using.
+* Bugs: these metrics are collected around the bugs that you would usually found during the testing and concerns and other potential issues.
+
 # 6. Demo: Exploratory Testing
+
+
+# 7. Exploratory Testing Approach: Paired Testing
+<br>
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/PairedTesting.png" height="400">
+</kbd>
+<br>
 # 7. Questions?
