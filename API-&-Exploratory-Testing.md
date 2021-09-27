@@ -11,7 +11,9 @@ In this tutorial, we'll learn a brief about the following concepts:
 
 # 1. Application Programming Interface
 An API (Application Programming Interface) is a software-to-software interface that enables two applications to exchange data among each other. 
-
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/API.png" height="600">
+</kbd>
 ### A. API verbs
 **GET**: Request to retrieve resource representation/information. As GET requests do not change the state of the resource, these are said to be safe methods. 
 <br>
