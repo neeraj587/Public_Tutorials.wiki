@@ -20,10 +20,14 @@ An API (Application Programming Interface) is a software-to-software interface t
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/API2.png" height="300">
 </kbd>
 <br>
+Let's discuss a concrete example here: [https://api.mathjs.org/](https://api.mathjs.org/).
+<br>
 ### a. API verbs
 **GET**: Request to retrieve resource representation/information. As GET requests do not change the state of the resource, these are said to be safe methods. 
 <br>
 Standard response code: 200 (OK)
+<br>
+e.g. [https://api.github.com/users/octocat](https://api.github.com/users/octocat)
 <br>
 <br>
 **POST**: Request to create new subordinate resources, e.g., a file is subordinate to a directory containing it or a row is subordinate to a database table.
@@ -39,10 +43,10 @@ Standard response code: 200 (OK) or 201 (Created)
 **DELETE**: As the name applies, DELETE requests are used to delete resources (identified by the Request-URI). A successful response of DELETE requests SHOULD be HTTP response code 200 (OK) if the response includes an entity describing the status, 202 (Accepted) if the action has been queued, or 204 (No Content) if the action has been performed but the response does not include an entity.
 <br>
 <br>
-**IDEMPOTENCY**:
+**IDEMPOTENCY**: An action that will always result in the same server state, no matter how many times we call it. So let's think about this with a silly example. Imagine you have a bookshelf full of books. If you come along and take all the books off the second shelf that action is idempotent. You can perform the same action again and again but the state of the bookshelf will stay the same.
 <br>
 <br>
-**SAFETY**:
+**SAFETY**: Safety in API designs just means that the action doesn't have any effect on the state. So if we turn to our bookshelf example, a safe action would be something like reading one of the titles on the spine of the book. When we do that nothing on the bookshelf has changed. We have not affected the state of it at all. And this really is just an example of a get action. In general, get actions on an API should be safe. They should not change anything on the server.
 <br>
 <br>
 <kbd>
@@ -76,7 +80,7 @@ _Talk about the importance of Documentation and author of the API._
 # 2. Postman
 
 If we want to test APIs, we're going to need to use a tool that will let us easily send and receive commands to the APIs that we're testing. 
-Postman is a very intuitive and easy to use tool when it comes to API testing. It's free to use and it has a large active user base, so there are many resources if you find yourself Googling for answers. 
+Postman is a very intuitive and easy to use tool when it comes to API testing. It's free to use and it has a large active user base, so there are many resources if you find yourself googling for answers. 
 
 _**"Postman is an application used for API testing. It is an HTTP client that tests HTTP requests, utilizing a graphical user interface, through which we obtain different types of responses that need to be subsequently validated."**_
 
