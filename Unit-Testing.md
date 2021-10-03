@@ -30,7 +30,7 @@ Poll 1
 1. Create a new project.
 
 <kbd>
-  <img style="opacity: 0.5;;" src="Create_Project1.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/Create_Project1.png" height="300">
 </kbd>
 
 2. Add dependency.
