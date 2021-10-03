@@ -1,5 +1,38 @@
-Intro to JUnit
+# Intro to Junit
 <br>
+Let's say you have an amazing application that's running well, but you'd like to make some changes to it. Without techniques such as JUnit this would be a very dangerous thing to do. Writing unit tests is very different from writing regular code. We'll start with the heart of JUnit, annotations. Then we'll move on to assertions. We also dive into some more advanced topics such as (indistinct) and running test parallel.
+
+### Prerequisite
+Basic Java and experience working with an IDE.
+
+### Unit testing
+
+### Advantages of unit testing
+1. Validate the smallest unit of software.
+2. Find bugs easy and early.
+3. Save time and money.
+4. Can force developers to write better and cleaner code.
+
+**_Note: Be aware that, only performing unit testing will not catch all the bugs._**
+
+### Junit
+* Unit testing framework for java.
+* Part of the xUnit series.
+* Enables automated unit testing.
+* Must-have for TDD.
+<br>
+Poll 1
+### Setting up Junit for eclipse
+
+
+
+
+
+
+
+
+
+
 Quiz 
 <br>
 Setting up Junit in eclipse 
