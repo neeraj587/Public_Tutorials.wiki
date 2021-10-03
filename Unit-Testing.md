@@ -22,9 +22,14 @@ Basic Java and experience working with an IDE.
 * Must-have for TDD.
 <br>
 Poll 1
+
 ### Setting up Junit for eclipse
 
-
+**Assumption:** Eclipse and SDK is installed.
+**Steps:**
+1. Create a new project.
+2. Add dependency.
+3. Test setup.
 
 
 
