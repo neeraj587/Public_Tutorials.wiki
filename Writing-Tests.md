@@ -15,5 +15,98 @@ Add a test class named _CodeTest _ and copy-paste the following code.
 Run the test and should see the test passes.
 <br>
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Firstrun.png" height="400">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Firstrun.png" height="350">
 </kbd>
+<br>
+
+_Excercise: Do it for the failure flow._
+<br>
+
+## Annotations
+* Starts with @
+* JUnit uses them a lot
+* Source code metadata 
+JUnit Annotations is a special form of syntactic meta-data that can be added to Java source code for better code readability and structure.
+<br>
+Example: we have already seen an example of annotation in our previous exercise of CodeTest. Some of the popular annotations are:
+<br>
+@Test, @Before, @BeforeClass, @After, @AfterClass and _@Ignores_. There are many more others, I'll let you explore this part.
+
+## Write and Run test classes and methods:
+Create a class **BankAccount** and copy-paste the following code:
+
+<kbd>
+public class BankAccount {
+	private double balance;
+	private double minBalance;
+	
+	public BankAccount(double balance, double minBalance) {
+		this.balance = balance;
+		this.minBalance = minBalance;
+	}
+	//Getter 
+	public double getBalance() {
+		return balance;
+	}
+
+	public double getMinBalance() {
+		return minBalance;
+	}
+	//methods
+	public double withdraw(double amount) {
+		if(balance-amount > minBalance) {
+			balance -= amount;
+			return balance;
+		}
+		else {
+			throw new RuntimeException();
+		}
+	}
+	
+	public double deposit(double amount) {
+		balance += amount;
+		return balance;
+		
+	}
+}
+</kbd>
+<br>
+Create a Test class **BankAccountTest** and copy-paste the following code:
+<br>
+<kbd>
+public class BankAccountTest {
+	
+	@Test
+	public void testWithdraw() {
+		BankAccount bankAccount = new BankAccount(500, -1000);
+		bankAccount.withdraw(300); 
+		assertEquals(200, bankAccount.getBalance());
+	}
+</kbd>
+<br>
+Run the test. 
+<br>
+Exercise: Trigger the exception. Write a test method for deposit and check both success and failure scenarios.
+<br>
+
+## Display Name
+* Improves the report.
+* Adding a display name for a test.
+* How? using an annotation!
+
+So we have written our first unit tests already. That's great. Let's inspect how we can improve the report that is coming out of this test using the display name. Display name is an annotation that allows us to replace a default name with a custom name. This allows us to make the report more descriptive.
+
+**Exercise:** 
+Add the following code under @Test annotation of your test class and execute the test. Identify the difference.
+<br>
+<kbd>
+@DisplayName("Withdraw 500 successfully")
+<br>
+<br>
+@DisplayName("Deposite 500 successfully")
+</kbd>
+<br>
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/dname.png" height="350">
+</kbd>
+<br>
