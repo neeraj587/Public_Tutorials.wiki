@@ -38,10 +38,7 @@ Poll 1
 </kbd>
 <br>
 2. Add dependency.
-<br>
-
 ```xml
-
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.source>16</maven.compiler.source>
@@ -56,11 +53,12 @@ Poll 1
       <scope>test</scope>
     </dependency>
   </dependencies>
-.```
+```xml
 <br>
 3. Test setup.
 <br>
-Please make sure your test runner is set to Junit5. 
+Please make sure your test runner is set to Junit5.
+<br>
 <hbd>
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/junit_runner.png" height="300">
 </kbd>
