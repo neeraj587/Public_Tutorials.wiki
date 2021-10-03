@@ -28,6 +28,11 @@ Poll 1
 **Assumption:** Eclipse and SDK is installed.
 **Steps:**
 1. Create a new project.
+
+<kbd>
+  <img style="opacity: 0.5;;" src="Create_Project1.png" height="300">
+</kbd>
+
 2. Add dependency.
 3. Test setup.
 
