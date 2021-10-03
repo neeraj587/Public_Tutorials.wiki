@@ -26,56 +26,16 @@ Poll 1
 ### Setting up Junit for eclipse
 
 **Assumption:** Eclipse and SDK is installed.
+<br>
 **Steps:**
 1. Create a new project.
-
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/Create_Project1.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Create_Project1.png" height="400">
+<br>
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Create_Project2.png" height="300">
+<br>
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Create_Project3.png" height="300">
 </kbd>
-
-2. Add dependency.
-3. Test setup.
-
-
-
-
-
-
-
-
-Quiz 
-<br>
-Setting up Junit in eclipse 
-<br>
-First test: Hello Junit
-<br>
-Quiz
-<br>
-Annotations
-<br>
-Write and Run test classes and methods
-<br>
-Display name - Advantage
-<br>
-Assertions Intro - Assertj
-<br>
-Test Execution order
-<br>
-Nested tests
-<br>
-Dependency Injection
-<br>
-Repeated test
-<br>
-Parameterized test
-<br>
-Before and After
-<br>
-Disabling unit tests
-<br>
-Quiz
-<br>
-Mockito
-<br>
-How to make code ready for unit test
 <br>
