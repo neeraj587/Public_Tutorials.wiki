@@ -14,9 +14,11 @@ Please add the following dependency in your POM file:
 </kbd>
 
 ## Exercise:
+###  Using Matchers with AssertJ
 Please follow along with the demo on screen:
 [detailed tutorial](https://www.vogella.com/tutorials/AssertJ/article.html)
-<br>
+
+### Creating customer matchers with AssertJ 
 Step 1. Create a class that extends AbstractAssert. Use the following code:
 <kbd>
 
@@ -67,3 +69,15 @@ Step 3. Create a customer matcher method that returns PlayerAssert. Call isNotNu
      }
 </kbd>
 
+Step 4. Call the customer assertThat created in your test class and run the test.
+<kbd>
+
+    public class PlayerStatisticsTestCustomMatcher {
+      @Test
+      public void playerConstructorAssignsName(){
+          Player player = new Player("Stuart", 30);
+          PlayerAssert.assertThat(player).hasName("Stuart");
+        
+    }
+
+</kbd>
