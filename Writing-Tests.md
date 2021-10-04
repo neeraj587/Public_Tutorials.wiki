@@ -182,3 +182,50 @@ Now update the code with the following snippet and run it again.
 
      }
 </kpd>
+
+## Nested tests:
+* Uses to control the relationship between tests.
+* Useful when: feature separation; code organized around method or feature.
+
+We have just seen test execution and how we can influence the order of our tests. With nested tests, we can control the relationship between tests. This can, for example, be useful when you would want to separate a certain feature or a specific method and organize your code around it. It is often also used to execute, in case of certain conditions, such as when you, when something is not found, when something is found, and for example, when an exception gets thrown.
+
+**Exercise:**
+Create a test class BankAccountNested and use the following code:
+
+<kpd>
+
+    public class BankAccountNested {
+
+	@Test
+	public void testWithdraw() {
+		BankAccount bankAccount = new BankAccount(500, -1000);
+		bankAccount.withdraw(300); 
+		assertEquals(200, bankAccount.getBalance());
+	}
+
+	@Test
+        public void testDeposit() {
+		BankAccount bankAccount = new BankAccount(500, 0);
+		bankAccount.deposit(500);
+		assertEquals(1000, bankAccount.getBalance());
+      }
+	
+       @Nested
+       class WhenBalanceEqualsZero {
+	   @Test
+	   public void testWithdrawMinimumBalanceIs0() {
+		BankAccount bankAccount = new BankAccount(0, 0);
+		assertThrows(RuntimeException.class, () -> bankAccount.withdraw(500));
+		}
+	    @Test
+		public void testWithdrawMinimumBalanceNegative1000() {
+		BankAccount bankAccount = new BankAccount(0, -1000);
+		assertEquals(-500, bankAccount.withdraw(500));
+		}	   
+       }		  
+	
+    }
+
+</kpd>
+
+Run the test. 
