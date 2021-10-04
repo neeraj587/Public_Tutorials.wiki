@@ -160,8 +160,9 @@ Create a new test class **BankAccountOrderedExecution** inside test and paste th
 <br>
 Now update the code with the following snippet and run it again.
 <kpd>
-@TestMethodOrder(MethodOrderer.OrderAnnotation.class)
-public class BankAccountOrderedExecution {
+
+    @TestMethodOrder(MethodOrderer.OrderAnnotation.class)
+    public class BankAccountOrderedExecution {
 
 	static BankAccount bankAccount = new BankAccount(0, 0);
 	
@@ -174,10 +175,10 @@ public class BankAccountOrderedExecution {
 
 	@Test
 	@Order(1)
-   public void testDeposit() {
+       public void testDeposit() {
 		bankAccount.deposit(500);
 		assertEquals(500, bankAccount.getBalance());
-   }
+        }
 
-}
+     }
 </kpd>
