@@ -270,3 +270,28 @@ Run the test.
 <kbd>
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/RepeatedTest.png" height="350">
 </kbd>
+
+## Parameterized Test:
+We've just learned how to repeat a test a certain number of times. This becomes way more interesting, combining it with parameterized tests. Using the @ParameterizedTest annotation enables us to specify a data source for our parameters. And when we want to run the test, a certain number of times, we can do so with different parameters.
+
+**Exercise:** Create a test class called **BankAccountParameterizedTest** and copy-paste the following code:
+
+<kpd>
+
+    public class BankAccountParameterizedTest {
+	@Test
+	@ParameterizedTest
+	@ValueSource(ints = {100, 200, 500, 800})
+	@DisplayName("Depositing successfully")
+       public void testDeposit(int amount) {
+		BankAccount bankAccount = new BankAccount(0, 0);
+		bankAccount.deposit(amount);
+		assertEquals(amount, bankAccount.getBalance());
+       }
+	
+     }
+</kpd>
+* Run the test.
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/ParametrizedTest.png" height="350">
+</kbd>
