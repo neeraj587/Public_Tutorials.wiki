@@ -119,4 +119,15 @@ Add the following code under @Test annotation of your test class and execute the
 Assertions are used to check a certain condition. If an assertion fails, the test fails. We can find the assertions in the assertions class in the org.junit.jupiter.api package. We usually use a static import for this one so that we can use all the methods without having the assertions. in front of them. There are very many methods inside this class, and they're all used to perform the actual tests. We have seen one already, assertEquals. you can find full list of assert statements [here](https://junit.org/junit4/javadoc/4.12/org/junit/Assert.html#assertNotEquals(double,%20double,%20double)).
 
 **Exercise:**
-Add the following code into your 
+<br>
+Add the following code into your **BankAccountTest** class: 
+<br>
+<kbd>
+   @Test
+   @DisplayName("Withdraw will become negative")
+   public void testWithdrawNotStuckAtZero() {
+		BankAccount bankAccount = new BankAccount(500, -1000);
+		bankAccount.withdraw(500);
+	    assertNotEquals(0, bankAccount.getBalance());
+}
+</kbd>
