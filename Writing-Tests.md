@@ -109,4 +109,14 @@ Add the following code under @Test annotation of your test class and execute the
 <kbd>
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/dname.png" height="350">
 </kbd>
-<br>
+
+## Assertions:
+* Check the outcome of the test.
+* If the assertion fails, the * test fails.
+* Assertion class in **org.junit.jupiter.api** package.
+* Many assertions available.
+
+Assertions are used to check a certain condition. If an assertion fails, the test fails. We can find the assertions in the assertions class in the org.junit.jupiter.api package. We usually use a static import for this one so that we can use all the methods without having the assertions. in front of them. There are very many methods inside this class, and they're all used to perform the actual tests. We have seen one already, assertEquals. you can find full list of assert statements [here](https://junit.org/junit4/javadoc/4.12/org/junit/Assert.html#assertNotEquals(double,%20double,%20double)).
+
+**Exercise:**
+Add the following code into your 
