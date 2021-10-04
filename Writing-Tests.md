@@ -242,3 +242,27 @@ Dependency injection is a way of having less tightly coupled classes, which is a
 <kbd>
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/DependencyInj.png" height="350">
 </kbd>
+
+## Repeated Test:
+We can repeat a test a certain number of times. You might guess how, using an annotation of course. We use the @RepeatedTest annotation for this, and this is great for several reasons. For example, testing the behaviour of an endpoint when you access it multiple times.
+
+**Exercise:** 
+Create a test class **BankAccountRepeatedTest** and use the following code.
+<kpd>
+
+    public class BankAccountRepeatedTest {
+	
+	   @Test
+	   @RepeatedTest(5)
+	   public void testDeposit() {
+			BankAccount bankAccount = new BankAccount(500, 0);
+			bankAccount.deposit(500);
+			assertEquals(1000, bankAccount.getBalance());
+	   }
+
+    }
+</kpd>
+Run the test.
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/RepeatedTest.png" height="350">
+</kbd>
