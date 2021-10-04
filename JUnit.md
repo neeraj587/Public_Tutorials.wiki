@@ -6,6 +6,7 @@ Let's say you have an amazing application that's running well, but you'd like to
 Basic Java and experience working with an IDE.
 
 ### Unit testing
+Unit testing is a software testing method by which individual units of source code—sets of one or more computer program modules together with associated control data, usage procedures, and operating procedures—are tested to determine whether they are fit for use.
 
 ### Advantages of unit testing
 1. Validate the smallest unit of software.
