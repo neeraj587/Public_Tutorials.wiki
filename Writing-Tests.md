@@ -131,3 +131,25 @@ Add the following code into your **BankAccountTest** class:
 	        assertNotEquals(0, bankAccount.getBalance());
 }
 </kbd>
+<br>
+Run the test.
+
+## Test Ordered Execution:
+
+Create a new test class **BankAccountOrderedExecution** inside test and paste the following code:
+<kpd>
+        public class BankAccountOrderedExecution {
+	static BankAccount bankAccount = new BankAccount(0, 0);
+	
+	@Test
+	public void testWithdraw() {
+		bankAccount.withdraw(300); 
+		assertEquals(200, bankAccount.getBalance());
+	}
+	@Test
+        public void testDeposit() {
+		bankAccount.deposit(500);
+		assertEquals(500, bankAccount.getBalance());
+   }
+</kpd>
+
