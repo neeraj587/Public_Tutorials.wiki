@@ -292,6 +292,7 @@ We've just learned how to repeat a test a certain number of times. This becomes 
      }
 </kpd>
 * Run the test.
+<br>
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/ParametrizedTest.png" height="350">
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/ParameterizedTest.png" height="350">
 </kbd>
