@@ -20,8 +20,6 @@ Basic Java and experience working with an IDE.
 * Part of the xUnit series.
 * Enables automated unit testing.
 * Must-have for TDD.
-<br>
-Poll 1
 
 ### Setting up Junit for eclipse
 
@@ -37,23 +35,22 @@ Poll 1
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Create_Project3.png" height="300">
 </kbd>
 <br>
-2. Add dependency.
-```xml
-  <properties>
-    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <maven.compiler.source>16</maven.compiler.source>
-    <maven.compiler.target>16</maven.compiler.target>
-  </properties>
+2. Update the properties and add the following dependency.
+<br>
+<kbd>
 
-  <dependencies>
+    <properties>
+      <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+      <maven.compiler.source>16</maven.compiler.source>
+      <maven.compiler.target>16</maven.compiler.target>
+    </properties>
     <dependency>
       <groupId>org.junit.jupiter</groupId>
       <artifactId>junit-jupiter</artifactId>
       <version>5.7.2</version>
       <scope>test</scope>
     </dependency>
-  </dependencies>
-```xml
+</kbd>
 <br>
 3. Test setup.
 <br>
