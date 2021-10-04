@@ -229,3 +229,16 @@ Create a test class BankAccountNested and use the following code:
 </kpd>
 
 Run the test. 
+
+## Dependency Injection:
+* Less tightly coupled classes.
+* Separation of concerns.
+* No need to manually create the instance; we get it handed to us.
+* In our case, **no new BankAccount(0,0)** anymore!
+Dependency injection is a way of having less tightly coupled classes, which is a good thing. Definitely for tests because it encourages separation of concerns even more, which is what we want when we're only testing units. Dependency injection occurs when we don't need to create the instance but we just get it handed to us. Dependency injection can be done in several ways on the field of a class but also on the method and the constructor parameters.
+
+**Example:** In the figure you can see an example of some pseudocode with dependency injection and without dependency injection. First, we have the without dependency injection. We have some sort of class, a car, and this car, it has an engine, and we need to instantiate this engine, either here or in the constructor or whenever we want to use it first. Then we have the rest of the code of the class. With dependency injection, we actually have the @Inject annotation, and the framework will be giving us our Engine object. So no need to instantiate it before moving on with the rest of your code. And this is on the field level but this can also be done on the method and on the constructor level.
+<br>
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/DependencyInj.png" height="350">
+</kbd>
