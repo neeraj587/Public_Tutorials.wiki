@@ -121,13 +121,13 @@ Assertions are used to check a certain condition. If an assertion fails, the tes
 **Exercise:**
 <br>
 Add the following code into your **BankAccountTest** class: 
-<br>
+
 <kbd>
-   @Test
-   @DisplayName("Withdraw will become negative")
+
    public void testWithdrawNotStuckAtZero() {
+
 		BankAccount bankAccount = new BankAccount(500, -1000);
 		bankAccount.withdraw(500);
-	    assertNotEquals(0, bankAccount.getBalance());
+	        assertNotEquals(0, bankAccount.getBalance());
 }
 </kbd>
