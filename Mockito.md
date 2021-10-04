@@ -59,6 +59,7 @@ Create a test class **CalculateMethodMockitoTest** and add the following code in
 </kpd>
 
 Now run the test. It should pass, change the value for mockito return to 1.0 and then again run the test, validate the result it should fail now.
+<br>
 <kbd>
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Mockito.png" height="400">
 </kbd>
