@@ -156,3 +156,28 @@ Create a new test class **BankAccountOrderedExecution** inside test and paste th
    }
 </kpd>
 
+* Run the test. And Analyse the issue. Run for one method should fail.
+<br>
+Now update the code with the following snippet and run it again.
+<kpd>
+@TestMethodOrder(MethodOrderer.OrderAnnotation.class)
+public class BankAccountOrderedExecution {
+
+	static BankAccount bankAccount = new BankAccount(0, 0);
+	
+	@Test
+	@Order(2)
+	public void testWithdraw() {
+		bankAccount.withdraw(300); 
+		assertEquals(200, bankAccount.getBalance());
+	}
+
+	@Test
+	@Order(1)
+   public void testDeposit() {
+		bankAccount.deposit(500);
+		assertEquals(500, bankAccount.getBalance());
+   }
+
+}
+</kpd>
