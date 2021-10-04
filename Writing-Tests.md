@@ -244,6 +244,9 @@ Dependency injection is a way of having less tightly coupled classes, which is a
 </kbd>
 
 ## Repeated Test:
+* Use @RepeatedTest.
+* Great for executing multiple times and testing the responses after the first time.
+<br>
 We can repeat a test a certain number of times. You might guess how, using an annotation of course. We use the @RepeatedTest annotation for this, and this is great for several reasons. For example, testing the behaviour of an endpoint when you access it multiple times.
 
 **Exercise:** 
@@ -263,6 +266,7 @@ Create a test class **BankAccountRepeatedTest** and use the following code.
     }
 </kpd>
 Run the test.
+<br>
 <kbd>
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/RepeatedTest.png" height="350">
 </kbd>
