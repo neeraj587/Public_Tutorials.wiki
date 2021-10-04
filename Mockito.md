@@ -25,7 +25,18 @@ Add the following block of code to your dependency file (POM).
 <br>
 Update the project.
 
-## A simple example for Mockito:
+
+## Methods to create mocks:
+Mockito provides several methods to create mock objects:
+* Using the **@ExtendWith(MockitoExtension.class)** extension for JUnit 5 in combination with the **@Mock** annotation on fields
+* Using the static **mock()** method.
+* Using the **@Mock** annotation.
+
+## A simple example for Mockito (using when.thenReturn()):
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/MockwhenThenReturn.png" height="200">
+</kbd>
+
 Create a test class **CalculateMethodMockitoTest** and add the following code in your class:
 <kpd>
 
@@ -52,5 +63,6 @@ Now run the test. It should pass, change the value for mockito return to 1.0 and
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Mockito.png" height="400">
 </kbd>
 # 
-_Note: As a prerequisite you need to write a sample code for calculateMethod class in your java source folder. Initialize the constructor and define a method divide._
+_Note: As a prerequisite, you need to write a sample code for calculateMethod class in your java source folder. Initialize the constructor and define a method divide._
 
+Reference: [here](https://www.vogella.com/tutorials/Mockito/article.html)
