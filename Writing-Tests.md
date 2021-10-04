@@ -137,8 +137,11 @@ Run the test.
 ## Test Ordered Execution:
 
 Create a new test class **BankAccountOrderedExecution** inside test and paste the following code:
+
 <kpd>
-        public class BankAccountOrderedExecution {
+    
+    public class BankAccountOrderedExecution {
+
 	static BankAccount bankAccount = new BankAccount(0, 0);
 	
 	@Test
