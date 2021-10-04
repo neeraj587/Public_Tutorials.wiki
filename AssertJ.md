@@ -16,3 +16,54 @@ Please add the following dependency in your POM file:
 ## Exercise:
 Please follow along with the demo on screen:
 [detailed tutorial](https://www.vogella.com/tutorials/AssertJ/article.html)
+<br>
+Step 1. Create a class that extends AbstractAssert. Use the following code:
+<kbd>
+
+    public class PlayerAssert extends AbstractAssert<PlayerAssert, Player> {
+      public static PlayerAssert assertThat(Player player){
+          return new PlayerAssert(player);
+       }
+
+       public PlayerAssert(Player player){
+           super(player, PlayerAssert.class);
+       }
+
+     public PlayerAssert hasName(String expectedName){
+
+         isNotNull();
+         if(!actual.getName().equals(expectedName)){
+
+             failWithMessage("Expected name: " + expectedName + ", but was: " + actual.getName());
+         }
+
+         return this;
+     }
+
+  }
+</kbd>
+<br>
+Step 2. Create a static assertThat method returning the PlayerAssert class.
+<br>
+<kbd>
+
+    public static PlayerAssert assertThat(Player player){
+        return new PlayerAssert(player);
+     }
+</kbd>
+
+Step 3. Create a customer matcher method that returns PlayerAssert. Call isNotNull() to make sure the argument is present and use failWithMessage() to cause the test to fail following the logical test.
+<kbd>
+
+     public PlayerAssert hasName(String expectedName){
+
+         isNotNull();
+         if(!actual.getName().equals(expectedName)){
+
+             failWithMessage("Expected name: " + expectedName + ", but was: " + actual.getName());
+         }
+
+         return this;
+     }
+</kbd>
+
