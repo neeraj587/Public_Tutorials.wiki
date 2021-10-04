@@ -296,3 +296,5 @@ We've just learned how to repeat a test a certain number of times. This becomes 
 <kbd>
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/ParameterizedTest.png" height="350">
 </kbd>
+
+Reference for more exploration: [here](https://www.vogella.com/tutorials/JUnit/article.html#junit5).
