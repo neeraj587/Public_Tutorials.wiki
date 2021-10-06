@@ -133,6 +133,8 @@ Add the following code into your **BankAccountTest** class:
 </kbd>
 <br>
 Run the test.
+<br>
+Show demo on isActive bank account.
 
 ## 4. Test Ordered Execution:
 
