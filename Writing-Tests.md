@@ -135,8 +135,15 @@ Add the following code into your **BankAccountTest** class:
 Run the test.
 <br>
 Show demo on isActive bank account and accountHolderName. (assertTrue & assertNotNull).
+## 4. Assumptions:
+Assumptions are a way of setting conditions for executing a test. If we meet the assumption, the test will get executed. If we don't meet the assumption, the test won't be executed. Assumptions are in a class in the **org.junit.jupiter.api** package. This class contains methods that will test assumptions. The main difference between assertions and assumptions is that a failed assumption does not lead to a failed test but to an aborted test instead.
 
-## 4. Test Ordered Execution:
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/assumption.png" height="350">
+</kbd>
+
+
+## 5. Test Ordered Execution:
 
 Create a new test class **BankAccountOrderedExecution** inside test and paste the following code:
 
