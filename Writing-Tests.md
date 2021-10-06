@@ -134,7 +134,7 @@ Add the following code into your **BankAccountTest** class:
 <br>
 Run the test.
 <br>
-Show demo on isActive bank account.
+Show demo on isActive bank account and accountHolderName. (assertTrue & assertNotNull).
 
 ## 4. Test Ordered Execution:
 
