@@ -22,7 +22,7 @@ Run the test and should see the test passes.
 _Excercise: Do it for the failure flow._
 <br>
 
-## Annotations
+## 1. Annotations
 * Starts with @
 * JUnit uses them a lot
 * Source code metadata 
@@ -89,7 +89,7 @@ Run the test.
 Exercise: Trigger the exception. Write a test method for deposit and check both success and failure scenarios.
 <br>
 
-## Display Name
+## 2. Display Name
 * Improves the report.
 * Adding a display name for a test.
 * How? using an annotation!
@@ -110,7 +110,7 @@ Add the following code under @Test annotation of your test class and execute the
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/dname.png" height="350">
 </kbd>
 
-## Assertions:
+## 3. Assertions:
 * Check the outcome of the test.
 * If the assertion fails, the * test fails.
 * Assertion class in **org.junit.jupiter.api** package.
@@ -134,7 +134,7 @@ Add the following code into your **BankAccountTest** class:
 <br>
 Run the test.
 
-## Test Ordered Execution:
+## 4. Test Ordered Execution:
 
 Create a new test class **BankAccountOrderedExecution** inside test and paste the following code:
 
@@ -183,7 +183,7 @@ Now update the code with the following snippet and run it again.
      }
 </kpd>
 
-## Nested tests:
+## 5. Nested tests:
 * Uses to control the relationship between tests.
 * Useful when: feature separation; code organized around method or feature.
 
@@ -230,7 +230,7 @@ Create a test class BankAccountNested and use the following code:
 
 Run the test. 
 
-## Dependency Injection:
+## 6. Dependency Injection:
 * Less tightly coupled classes.
 * Separation of concerns.
 * No need to manually create the instance; we get it handed to us.
@@ -243,7 +243,7 @@ Dependency injection is a way of having less tightly coupled classes, which is a
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/DependencyInj.png" height="350">
 </kbd>
 
-## Repeated Test:
+## 7. Repeated Test:
 * Use @RepeatedTest.
 * Great for executing multiple times and testing the responses after the first time.
 <br>
@@ -271,7 +271,7 @@ Run the test.
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/RepeatedTest.png" height="350">
 </kbd>
 
-## Parameterized Test:
+## 8. Parameterized Test:
 We've just learned how to repeat a test a certain number of times. This becomes way more interesting, combining it with parameterized tests. Using the @ParameterizedTest annotation enables us to specify a data source for our parameters. And when we want to run the test, a certain number of times, we can do so with different parameters.
 
 **Exercise:** Create a test class called **BankAccountParameterizedTest** and copy-paste the following code:
