@@ -1,5 +1,5 @@
 * [Tutorial4: Unit Test](./JUnit)
     * [JUnit-Setup](./JUnit)
-    * [JUnit Hands-on](./Writing-Tests)
+    * [JUnit Hands-on](./Junit-Hands-on)
     * [AssertJ](./AssertJ)
     * [Mockito](./Mockito)
