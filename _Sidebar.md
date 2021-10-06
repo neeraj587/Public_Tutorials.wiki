@@ -1,1 +1,1 @@
-* [API-&-Exploratory-Testing](./API-&-Exploratory-Testing.md)
+* [API-&-Exploratory-Testing](./API-&-Exploratory-Testing)
