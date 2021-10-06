@@ -197,7 +197,7 @@ Now update the code with the following snippet and run it again.
      }
 </kpd>
 
-## 5. Nested tests:
+## 6. Nested tests:
 * Uses to control the relationship between tests.
 * Useful when: feature separation; code organized around method or feature.
 
@@ -244,7 +244,7 @@ Create a test class BankAccountNested and use the following code:
 
 Run the test. 
 
-## 6. Dependency Injection:
+## 7. Dependency Injection:
 * Less tightly coupled classes.
 * Separation of concerns.
 * No need to manually create the instance; we get it handed to us.
@@ -257,7 +257,7 @@ Dependency injection is a way of having less tightly coupled classes, which is a
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/DependencyInj.png" height="350">
 </kbd>
 
-## 7. Repeated Test:
+## 8. Repeated Test:
 * Use @RepeatedTest.
 * Great for executing multiple times and testing the responses after the first time.
 <br>
@@ -285,7 +285,7 @@ Run the test.
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/RepeatedTest.png" height="350">
 </kbd>
 
-## 8. Parameterized Test:
+## 9. Parameterized Test:
 We've just learned how to repeat a test a certain number of times. This becomes way more interesting, combining it with parameterized tests. Using the @ParameterizedTest annotation enables us to specify a data source for our parameters. And when we want to run the test, a certain number of times, we can do so with different parameters.
 
 **Exercise:** Create a test class called **BankAccountParameterizedTest** and copy-paste the following code:
@@ -311,4 +311,10 @@ We've just learned how to repeat a test a certain number of times. This becomes 
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/ParameterizedTest.png" height="350">
 </kbd>
 
+## 10. Lifecycle-control: Before and after
+
+Many cases, you would want to do something before and after your tests. We can perform certain actions before and after our test methods using, well, of course, annotations.
+<br>
+**Exercise**: Follow on-screen demo.
+<br>
 Reference for more exploration: [here](https://www.vogella.com/tutorials/JUnit/article.html#junit5).
