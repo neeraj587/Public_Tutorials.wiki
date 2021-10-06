@@ -142,6 +142,7 @@ Assumptions are a way of setting conditions for executing a test. If we meet the
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/assumption.png" height="350">
 </kbd>
 
+**Exercise**: Follow the demo on the previous **assertTrue** example. (assumeTrue, bankAccount is not null).
 
 ## 5. Test Ordered Execution:
 
