@@ -16,11 +16,9 @@ Unit testing is a software testing method by which individual units of source co
 
 **Quiz:**
 1. Why do we need more testing than just unit testing?
-<br>
 2. What does unit testing do for code quality?
-<br>
 3. What are the advantages of TDD for your software?
-<br>
+
 **_Note: Be aware that, only performing unit testing will not catch all the bugs._**
 
 ### Junit
