@@ -64,6 +64,20 @@ Our report shows 21% instructions coverage, 17% branches coverage, 3/5 for cyclo
 
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/CoverageReport.png" height="200">
 </kbd>
+<br>
+
+* **Red diamond** means that no branches have been exercised during the test phase. 
+* **Yellow diamond** shows that the code is partially covered – some branches have not been exercised.
+* **Green diamond** means that all branches have been exercised during the test.
+<br>
+<br>
+JaCoCo mainly provides three important metrics:
+
+* **Lines coverage** reflects the amount of code that has been exercised based on the number of Java byte code instructions called by the tests.
+* **Branches coverage** shows the percent of exercised branches in the code, typically related to if/else and switch statements.
+* **Cyclomatic complexity** reflects the complexity of code by giving the number of paths needed to cover all the possible paths in a code through linear combination.
+<br>
+To take a trivial example, if there are no if or switch statements in the code, the cyclomatic complexity will be 1, as we only need one execution path to cover the entire code.
 
 # Code Coverage Score
 
