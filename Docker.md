@@ -27,10 +27,60 @@ Follow on-screen demo for the following commands:
 
 ### Docker Under the Hood
 The docker daemon runs on your host operating system. A daemon is just a computer program that runs as a background process. The daemon exposes a REST API. This REST API specifies interfaces which other tools can use to talk to the daemon and tell it what to do. The command-line interface, or docker CLI, is the most common means of communicating with the docker daemon. The docker daemon creates and manages Docker objects. These are images, containers, networks, and volumes. So this is a client server architecture. The daemon is the server and is always listening out for any requests, and the docker CLI that we've been using all along is one of the clients that you can use to communicate with the server and tell it what to do.
+<br>
 <kbd>
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Docke.png" height="400">
+<br>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Docke.png" height="400">
+</kbd>
 
-# CI and Deployment with Docker
+* docker container run hello-world
+
+# Working with Dockerfiles
+Docker builds images automatically by reading the instructions from a Dockerfile in order. So let's look at the components of a Dockerfile.
+
+* _FROM (image-name)_:
+Dockerfile usually starts with a FROM instruction. The image can be any valid image.
+
+* _LABEL <key=value>_:
+
+You can also add labels to your image to help organize images by project. The label instruction adds metadata to an image and is a key value pair. You can include spaces within a label value by using quotes and run across several lines using a backslash
+<br>
+<br>
+* WORKDIR /dir
+<br>
+The WORKDIR command sets the working directory for any run, command, entry point, copy and add instructions that fall in the Dockerfile. Now if the working directory doesn't exist it will be created even if it's not used in any further command. 
+<br>
+<br>
+* COPY . /data
+<br>
+The COPY instruction copies new files or directories from the source and adds them to the file system of the container at the path destination.
+<br>
+<br>
+* RUN cmd 
+<br>
+The RUN instruction will execute any commands in a new layer on top of the current image and commits the results. The image that you'll get will be used for the next steps in the Dockerfile, so it's a good idea to have fewer RUN statements and split long or complex RUN statements across multiple lines separated with backslashes this makes your Dockerfile more readable
+<br>
+<br>
+RUN pip install jupyter &&/
+<br>    
+pip install pandas &&/
+<br>
+pip install matplotlib
+<br>
+<br>
+* **EXPOSE <port>**
+<br>
+The EXPOSE instruction indicates the ports in which a container listens for connections so it's always a good idea to use well known traditional ports for application where possible. The EXPOSE instruction is really a message from the creator of the container to whoever uses it. You're telling them which ports will need to be used. However, you will only publish the port when you use the dash P flag when running a container.
+<br>
+<br>
+* CMD ['command1','command2']
+<br>
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Dockerfile.png" height="400">
+</kbd>
+
+# Troubleshooting Dockerfile
 ### Continuous Integration: Travis file  
 ### Setup GitHub and Travis for CI 
 ### Application Deployement with Docker
