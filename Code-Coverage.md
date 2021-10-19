@@ -1,4 +1,4 @@
-# Introduction
+# 1. Introduction
 Code coverage is a metric that can help you understand how much of your source is tested. It's a very useful metric that can help you assess the quality of your test suite, and we will see here how you can get started with your projects.
 <br>
 Code coverage tools will use one or more criteria to determine how your code was exercised or not during the execution of your test suite. The common metrics that you might see mentioned in your coverage reports include:
@@ -9,13 +9,13 @@ Code coverage tools will use one or more criteria to determine how your code was
 * **Condition coverage:** how many of the boolean sub-expressions have been tested for a true and a false value.
 * **Line coverage:** how many of lines of source code have been tested.
 
-# Code Coverage Tool: Jacoco
+# 2. Code Coverage Tool: Jacoco
 Jacoco is an open-source project, which can be used to check production code for test code coverage. It creates reports and integrates well with IDEs like the Eclipse IDE. Integration is also available for other IDEs and continuous integration environments. So there are also Gradle, SonarQube and Jenkins plugins to make these code coverage checks outside the IDE and therefore globally available to the development team.
 
 ### Installation for Eclipse IDE
 Please follow the steps mentioned [here](https://www.vogella.com/tutorials/Jacoco/article.html).
 
-# Running Code Coverage
+# 3. Running Code Coverage
 Before we start looking at JaCoCo's code coverage capabilities, we need to have a code sample. Here's a simple Java function that checks whether a string reads the same backwards and forward:
 <kbd>
   
@@ -79,7 +79,7 @@ JaCoCo mainly provides three important metrics:
 <br>
 To take a trivial example, if there are no if or switch statements in the code, the cyclomatic complexity will be 1, as we only need one execution path to cover the entire code.
 
-# Code Coverage Score
+# 4. Code Coverage Score
 
 Now that we know a bit about how JaCoCo works, let's improve our code coverage score.<br>
 In order to achieve 100% code coverage, we need to introduce tests that cover the missing parts shown in the initial report:
