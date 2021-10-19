@@ -54,7 +54,7 @@ Now we can use the jacoco:report in order to generate readable code coverage rep
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/CoverageCounters.png" height="300">
 </kbd>
 
-# Code Coverage Report Analysis
+# 4. Code Coverage Report Analysis
 Following insights in the report, we can drill through a more detailed view for each Java class:
 <br>
 Our report shows 21% instructions coverage, 17% branches coverage, 3/5 for cyclomatic complexity, and so on. The 38 instructions shown by JaCoCo in the report refer to the byte code instructions, as opposed to ordinary Java code instructions. JaCoCo reports help us visually analyze code coverage by using diamonds with colors for branches, and background colors for lines
@@ -79,7 +79,7 @@ JaCoCo mainly provides three important metrics:
 <br>
 To take a trivial example, if there are no if or switch statements in the code, the cyclomatic complexity will be 1, as we only need one execution path to cover the entire code.
 
-# 4. Code Coverage Score
+# 5. Code Coverage Score
 
 Now that we know a bit about how JaCoCo works, let's improve our code coverage score.<br>
 In order to achieve 100% code coverage, we need to introduce tests that cover the missing parts shown in the initial report:
