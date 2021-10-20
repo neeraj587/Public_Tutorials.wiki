@@ -1,11 +1,25 @@
 # Introduction to Spring Boot
 
+**1. Spring Framework**
+
+* The Spring framework provides comprehensive support for developing Java applications.
+* Provides the plumbing
+* OOP best practices built-in
+* DRY Principle
 
 
+**2. Why Spring Boot:**
+* Supports rapid development 
+* Removes boilerplate of application setup
+* Many uses
+* Cloud-native support, but also traditional
 
-
-
-
+**3. BDD (Behaviour Driven Development):**
+This to the table a human-friendly style of writing test scenarios by structuring the test into three parts. 
+<br>
+_**Given**_ - _**When**_ - _**Then**_ 
+<br>
+[Reference](https://spring.io/guides/gs/spring-boot/) to explore more on this topic. 
 
 # Integration Testing Against a Real Database
 ### Key 1: Choosing the right interaction to test 
