@@ -130,10 +130,12 @@ The Rest Service <kbd>StudentController</kbd> exposes a couple of get services.
 When we are writing an integration test for a rest service, we would want to launch the entire spring context.
 
 * <kbd>@SpringBootTest(classes = StudentServicesApplication.class, webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)</kbd> : Launch the entire Spring Boot Application on a Random Port
-
 * <kbd>@LocalServerPort private int port;</kbd>: Autowire the random port into the variable so that we can use it to create the url.
 * <kbd>createURLWithPort(String uri)<kbd>: Utility method to create the url given an uri. It appends the port.
 * <kbd>HttpEntity<String> entity = new HttpEntity<String>(null, headers);<kbd>: We use entity so that we have the flexibility of adding in request headers in future.
 * <kbd>restTemplate.exchange(createURLWithPort("/students/Student1/courses/Course1"),HttpMethod.GET, entity, String.class)</kbd>: Fire a GET request to the specify uri and get the response as a String.
 * <kbd>JSONAssert.assertEquals(expected, response.getBody(), false)</kbd>: Assert that the response contains expected fields.
+
 [github](https://github.com/neeraj587/Integration-Test-ECSE-429) for the source code.
+<br>
+Now run and test the service.
