@@ -1,8 +1,12 @@
 # Introduction:
 
 ### 1. What and Why?
-<br>
 You can think of Docker as a platform to develop, deploy and run applications with containers. This means that your application works in exactly the same environment whether that's on your computer or someone else's.
+<br>
+<br>
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/Docker.png" height="400">
+</kbd>
 
 ### 2. Installation
 1. Install docker on mac: [Steps to follow](https://docs.docker.com/desktop/mac/install/)
@@ -20,8 +24,10 @@ Docker Image Commands:
 A Container is a running Docker image. So in this section on containers, let's create our own Docker file that we'll run in a container. Let's use the Ubuntu image from the previous demo, and let's add Python on top.
 
 Follow on-screen demo for the following commands: 
-* docker container build -it first .
+* docker container build first .
+* docker container run first .
 * docker container run -it first .
+* docker container ls
 * docker container ls -a -q
 * docker container rm <id>
 
@@ -115,10 +121,6 @@ The below screenshot shows the overview of the above steps.
   <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/DockerVerify.png" height="400">
 </kbd>
 
-# Troubleshooting Dockerfile
-### Continuous Integration: Travis file  
-### Setup GitHub and Travis for CI 
-### Application Deployement with Docker
-### Application lifecycle with CI and Docker
+[Reference](https://docs.docker.com/get-started/) for more exploration.
 
  
