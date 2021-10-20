@@ -136,3 +136,4 @@ When we are writing an integration test for a rest service, we would want to lau
 * <kbd>HttpEntity<String> entity = new HttpEntity<String>(null, headers);<kbd>: We use entity so that we have the flexibility of adding in request headers in future.
 * <kbd>restTemplate.exchange(createURLWithPort("/students/Student1/courses/Course1"),HttpMethod.GET, entity, String.class)</kbd>: Fire a GET request to the specify uri and get the response as a String.
 * <kbd>JSONAssert.assertEquals(expected, response.getBody(), false)</kbd>: Assert that the response contains expected fields.
+[github](https://github.com/neeraj587/Integration-Test-ECSE-429) for the source code.
