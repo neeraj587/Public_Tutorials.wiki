@@ -62,6 +62,10 @@ This gives more clarity to our test as we are following natural language that is
 
 # Demo (Writing Integration Tests for Rest Service)
 
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/directory.png" height="400">
+</kbd>
+
 ### Overview
 Following is the order we do things in this guide:
 <br>
@@ -89,6 +93,7 @@ As shown in the image above, the following steps have to be done
 * Click Generate Project.
 * Import the project into Eclipse.
 
+Please update your POM file with this sample [POM file](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/pom-integration.xml).
 
 ### 2. Implementing Business Service for your Application
 All applications need data. Instead of talking to a real database, we will use an ArrayList - kind of an in-memory data store.
@@ -107,6 +112,8 @@ Refer to these files at the bottom of the article for exact implementation of th
 * src/main/java/com/in28minutes/springboot/model/Student.java
 * src/main/java/com/in28minutes/springboot/service/StudentService.java
 
+[github](https://github.com/neeraj587/Integration-Test-ECSE-429) for the source code.
+
 ### 3. Adding a Couple of GET Rest Services
 
 The Rest Service <kbd>StudentController</kbd> exposes a couple of get services.
@@ -115,6 +122,8 @@ The Rest Service <kbd>StudentController</kbd> exposes a couple of get services.
 * <kbd>@GetMapping("/students/{studentId}/courses")</kbd>: Exposing a Get Service with studentId as a path variable
 * <kbd>@GetMapping("/students/{studentId}/courses/{courseId}")</kbd>: Exposing a Get Service for retrieving specific course of a student.
 * <kbd>@PathVariable String studentId </kbd>: Value of studentId from the uri will be mapped to this parameter.
+
+[github](https://github.com/neeraj587/Integration-Test-ECSE-429) for the source code.
 
 ### 4. Integration Testing the Get Rest Service
 
